@@ -7,7 +7,7 @@ def test_add_positive():
 
 def test_add_negative():
     # 使用assert验证add(-1, 1)的结果等于0
-assert add(-1,1)==0
+    assert add(-1,1)==0
 
 
 def test_multiply_positive():
@@ -16,4 +16,4 @@ def test_multiply_positive():
 
 def test_multiply_zero():
     # 使用assert验证multiply(2, 0)的结果等于0
- assert multiply(2, 0) == 0
+    assert multiply(2, 0) == 0
